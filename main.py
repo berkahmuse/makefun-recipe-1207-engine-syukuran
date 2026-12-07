@@ -1,7 +1,7 @@
 from pathlib import Path
 
 ENTRY = """Rendang Sapi Padang (serves 6)
-Dark, glossy beef in coconut-chili gravy reduced until the oil shines: deep, warm, savoury, with lemongrass and turmeric-leaf perfume.
+Dark, glossy beef in coconut-chili gravy reduced until oil shines: deep and savoury, lemongrass and turmeric-leaf perfume.
 Ingredients: 1 kg beef chuck in 5 cm cubes; 1 litre thick coconut milk; 3 tbsp oil; 15 shallots; 8 garlic cloves; 100 g red chilies; 5 cm ginger; 5 cm galangal; 4 cm turmeric; 3 lemongrass stalks, bruised; 6 kaffir lime leaves; 1 turmeric leaf, knotted; 2 bay leaves; 1 cinnamon stick; 3 cloves; 1 tsp salt; 1 tbsp palm sugar.
 1. Blend shallots, garlic, chilies, ginger, galangal and turmeric smooth.
 2. Simmer coconut milk with paste, lemongrass, leaves, cinnamon and cloves over medium heat, stirring, 15 minutes until fragrant and slightly thick.
